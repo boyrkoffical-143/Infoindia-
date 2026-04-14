@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Number Info API</title>
+  <style>
+    body {
+      background: #0d1117;
+      color: #00ff9f;
+      font-family: Consolas, monospace;
+      padding: 20px;
+    }
+    .container {
+      background: #161b22;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #00ff9f33;
+    }
+    h2 {
+      color: #58a6ff;
+    }
+    pre {
+      white-space: pre-wrap;
+      word-wrap: break-word;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h2>📡 Number Info API Response</h2>
+  <pre id="output"></pre>
+</div>
+
+<script>
+const data = {
+  "status": "success",
+  "count": 1,
+  "search_time": "6.3ms",
+  "results": [
+    {
+      "mobile": "9883404018",
+      "name": "Jayanta Pramanik",
+      "fname": "Amal pramanik",
+      "address": "Jirapara gangduari gangaduari garhbeta-ii jirapara Garhbeta-II paschim medinipur West Bengal 721121",
+      "alt": "9800032375",
+      "circle": "JIO WB",
+      "id": "479732835594",
+      "email": ""
+    }
+  ]
+};
+
+document.getElementById("output").textContent =
+  JSON.stringify(data, null, 2);
+</script>
+
+</body>
+</html>
